@@ -1,0 +1,51 @@
+﻿<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>C Study Desk</title>
+<link rel="stylesheet" href="desk.css">
+<body>
+<aside id="rail">
+  <div class="brand"><b>C</b> Study Desk</div>
+  <nav aria-label="Study tools">
+    <a href="#home">Overview</a>
+    <a href="#map">Chapter map</a>
+    <a href="#diagnostic">Diagnostic</a>
+    <a href="#lab">Trace lab</a>
+    <a href="#practice">Practice</a>
+    <a href="#exam">Mock exam</a>
+    <a href="#review">Review sheets</a>
+    <a href="#library">Source PDFs</a>
+    <a href="#learn">Guided lessons</a>
+  </nav>
+  <div class="foot">A Book on C<br>Chapters 1–12</div>
+</aside>
+<div id="work">
+  <header><span id="location"></span><span id="status" role="status"></span>
+    <div class="row"><span id="clock"></span><button id="toggleNotes">Notebook</button></div>
+  </header>
+  <div id="layout">
+    <main><div id="view"></div>
+      <section id="library" hidden>
+        <h1>Source PDFs</h1>
+        <div class="box">
+          <p id="pick">Select a paper, tutor packet or chapter from Downloads → test book on c.</p>
+          <input id="pdf" type="file" accept="application/pdf,.pdf" aria-label="Open local PDF">
+          <iframe id="reader" title="Source PDF" hidden></iframe>
+        </div>
+        <div id="pdfGuide"></div>
+      </section>
+    </main>
+    <aside id="pad" hidden>
+      <div class="spread"><h2>Notebook</h2><button id="closeNotes" aria-label="Close notebook">×</button></div>
+      <textarea id="notes" aria-label="Notes" placeholder="Jot down your answer or a rule…"></textarea>
+      <div class="spread"><b>Scratchpad</b><button id="undo">Undo stroke</button></div>
+      <canvas id="sketch" width="1200" height="1000" aria-label="Sketch with mouse or stylus"></canvas>
+      <div class="spread"><small id="save" role="status"></small><button id="export">Download notes + sketch</button></div>
+    </aside>
+  </div>
+</div>
+<script src="sections.js"></script><script src="traces.js"></script>
+<script src="questions.js"></script><script src="sheets.js"></script>
+<script src="desk.js"></script><script src="notebook.js"></script>
+</body></html>
